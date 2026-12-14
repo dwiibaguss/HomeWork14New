@@ -1,0 +1,8 @@
+selenium
+pytest
+pytest-html
+behave
+behave-html-formatter
+python-dotenv
+allure-behave
+allure-pytest
